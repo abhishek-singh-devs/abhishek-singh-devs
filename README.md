@@ -61,13 +61,20 @@ Student team project where I contributed to frontend/UI work for a civic reporti
 <br/>
 
 <a href="https://tetset.netlify.app">
-<img src="https://img.shields.io/badge/TETSET-LIVE%20PROJECT-10201E?style=for-the-badge&logo=netlify&logoColor=55DCC0" alt="Tetset live on Netlify" />
+<img src="assets/tetset-project.svg" width="100%" alt="Tetset — AI website testing dashboard concept, live frontend demo" />
 </a>
 
-**Tetset — AI Website Testing Interface**  
-A responsive web-testing dashboard concept I built to explore website quality workflows across security, performance, accessibility, SEO, broken links, and forms. The current release is a **frontend demo**: scan reports and authentication are simulated; real crawling, backend services, and persistent accounts are future work.
+**Tetset — AI Website Testing Dashboard**  
+A web-quality testing concept designed to bring key website checks into one workspace. The interface explores **security, performance, SEO, accessibility, broken links, and form testing**, with scan summaries and category-level insights.
 
-[Visit the live demo →](https://tetset.netlify.app) · [View the source code →](https://github.com/abhishek-singh-devs/Tetset)
+**My work:** Built the responsive frontend experience, dashboard interface, visual reporting elements, and interactive demo flows.
+
+**Tech:** HTML · CSS · JavaScript · GSAP · Three.js
+
+**Live demo:** [tetset.netlify.app](https://tetset.netlify.app)  
+**Source code:** [github.com/abhishek-singh-devs/Tetset](https://github.com/abhishek-singh-devs/Tetset)
+
+*Project status: frontend demo. Scan results and authentication are simulated; live crawling, backend services, and persistent user accounts are not implemented yet.*
 
 
 <img src="assets/divider.svg" width="100%" alt="" />
