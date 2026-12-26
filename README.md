@@ -58,6 +58,17 @@ An academic comparison of three commercial honey samples using selected qualitat
 Student team project where I contributed to frontend/UI work for a civic reporting concept, including interface and map-visualisation elements.
 
 [Explore the team repository →](https://github.com/UjjvxL/Pawlytics)
+<br/>
+
+<a href="https://tetset.netlify.app">
+<img src="https://img.shields.io/badge/TETSET-LIVE%20PROJECT-10201E?style=for-the-badge&logo=netlify&logoColor=55DCC0" alt="Tetset live on Netlify" />
+</a>
+
+**Tetset — AI Website Testing Interface**  
+A responsive web-testing dashboard concept I built to explore website quality workflows across security, performance, accessibility, SEO, broken links, and forms. The current release is a **frontend demo**: scan reports and authentication are simulated; real crawling, backend services, and persistent accounts are future work.
+
+[Visit the live demo →](https://tetset.netlify.app) · [View the source code →](https://github.com/abhishek-singh-devs/Tetset)
+
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
