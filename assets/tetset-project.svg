@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" role="img" aria-labelledby="title desc">
+<title id="title">Tetset AI website testing project</title>
+<desc id="desc">A dark teal quality assurance dashboard illustration with a website health score, scan categories, and issue indicators. Frontend demo project.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0D1B1A"/><stop offset="1" stop-color="#18231F"/></linearGradient>
+  <linearGradient id="mint" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#55DCC0"/><stop offset="1" stop-color="#8BCBB1"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E9C477"/><stop offset="1" stop-color="#A97942"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#8BDDCF" stroke-opacity=".055"/></pattern>
+</defs>
+<rect x="1" y="1" width="898" height="278" rx="17" fill="url(#bg)" stroke="#35675C"/>
+<rect x="1" y="1" width="898" height="278" rx="17" fill="url(#grid)"/>
+<text x="34" y="40" fill="#79B5A4" font-family="monospace" font-size="11" letter-spacing="2.6">03 / WEB QUALITY PROJECT</text>
+<text x="34" y="96" fill="#F0F5EE" font-family="Arial,Helvetica,sans-serif" font-size="45" font-weight="700">TETSET</text>
+<text x="36" y="126" fill="#B6C9BE" font-family="monospace" font-size="12">AI WEBSITE TESTING  ·  QUALITY INSIGHTS</text>
+<rect x="35" y="151" width="400" height="2" fill="url(#mint)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="36" y="184" fill="#E2EEE6" font-size="14">A dashboard concept for better websites</text>
+<text x="36" y="210" fill="#8FA99B" font-size="11">Security · Performance · SEO · Accessibility</text>
+<rect x="36" y="232" width="130" height="24" rx="12" fill="#153C34" stroke="#3D8571"/>
+<text x="101" y="248" text-anchor="middle" fill="#8CE3CB" font-family="monospace" font-size="10">LIVE DEMO</text>
+<text x="180" y="248" fill="#829A8D" font-family="monospace" font-size="10">FRONTEND CONCEPT</text>
+</g>
+<g transform="translate(520 27)">
+  <rect width="344" height="225" rx="12" fill="#081513" stroke="#315B50"/>
+  <rect x="14" y="14" width="316" height="25" rx="6" fill="#112923"/>
+  <circle cx="27" cy="26" r="3" fill="#E9C477"/><circle cx="39" cy="26" r="3" fill="#55DCC0"/><circle cx="51" cy="26" r="3" fill="#668A7C"/>
+  <text x="69" y="30" fill="#9EB7A9" font-family="monospace" font-size="9">TETSET / SITE OVERVIEW</text>
+  <rect x="14" y="51" width="116" height="156" rx="8" fill="#10231F" stroke="#2B5147"/>
+  <text x="27" y="72" fill="#8FA99B" font-family="monospace" font-size="8">HEALTH SCORE</text>
+  <circle cx="72" cy="119" r="31" fill="none" stroke="#29473E" stroke-width="7"/>
+  <circle cx="72" cy="119" r="31" fill="none" stroke="url(#mint)" stroke-width="7" stroke-linecap="round" stroke-dasharray="145 195" transform="rotate(-90 72 119)"/>
+  <text x="72" y="124" fill="#F0F5EE" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle">74</text>
+  <text x="72" y="169" fill="#8FA99B" font-family="monospace" font-size="8" text-anchor="middle">DEMO METRIC</text>
+  <text x="72" y="185" fill="#D9C18B" font-family="monospace" font-size="8" text-anchor="middle">SAMPLE DATA</text>
+  <g transform="translate(143 52)" font-family="monospace" font-size="9">
+    <text x="0" y="13" fill="#A7BDB1">TEST CATEGORIES</text>
+    <g fill="#DCE9E0"><text x="0" y="43">Performance</text><text x="0" y="76">Accessibility</text><text x="0" y="109">SEO</text><text x="0" y="142">Security</text></g>
+    <g fill="#203C33"><rect x="112" y="34" width="74" height="7" rx="3"/><rect x="112" y="67" width="74" height="7" rx="3"/><rect x="112" y="100" width="74" height="7" rx="3"/><rect x="112" y="133" width="74" height="7" rx="3"/></g>
+    <g fill="url(#mint)"><rect x="112" y="34" width="55" height="7" rx="3"/><rect x="112" y="67" width="43" height="7" rx="3"/><rect x="112" y="100" width="62" height="7" rx="3"/><rect x="112" y="133" width="49" height="7" rx="3"/></g>
+    <g fill="#E9C477"><circle cx="201" cy="37" r="3"/><circle cx="201" cy="70" r="3"/><circle cx="201" cy="103" r="3"/><circle cx="201" cy="136" r="3"/></g>
+  </g>
+  <rect x="143" y="211" width="187" height="1" fill="#29473E"/>
+</g>
+<text x="35" y="270" fill="#718B7F" font-family="Arial,Helvetica,sans-serif" font-size="9">Illustrative interface — scan scores and authentication are simulated in this release.</text>
+</svg>
